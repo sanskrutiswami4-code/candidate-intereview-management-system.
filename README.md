@@ -1,1 +1,0 @@
-# candidate-intereview-management-system.
