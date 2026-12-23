@@ -1,0 +1,27 @@
+test_cli_and_restart (test_interfaces.MenuTests.test_cli_and_restart) ... ok
+test_reject_bad_data (test_interfaces.WebTests.test_reject_bad_data) ... ok
+test_static_files (test_interfaces.WebTests.test_static_files) ... ok
+test_web_workflow (test_interfaces.WebTests.test_web_workflow) ... ok
+test_restart_backup_restore (test_workflow.FileTests.test_restart_backup_restore) ... ok
+test_date_and_mode (test_workflow.ModelTests.test_date_and_mode) ... ok
+test_invalid_optional_fields (test_workflow.ModelTests.test_invalid_optional_fields) ... ok
+test_required_values (test_workflow.ModelTests.test_required_values) ... ok
+test_trim_and_uppercase_ids (test_workflow.ModelTests.test_trim_and_uppercase_ids) ... ok
+test_conflict_preserves_every_record (test_workflow.WorkflowTests.test_conflict_preserves_every_record) ... ok
+test_date_order_with_several_interviews (test_workflow.WorkflowTests.test_date_order_with_several_interviews) ... ok
+test_demo_leaves_example_ids_free (test_workflow.WorkflowTests.test_demo_leaves_example_ids_free) ... ok
+test_duplicate_ids_and_pairs (test_workflow.WorkflowTests.test_duplicate_ids_and_pairs) ... ok
+test_empty_database (test_workflow.WorkflowTests.test_empty_database) ... ok
+test_missing_records (test_workflow.WorkflowTests.test_missing_records) ... ok
+test_no_partial_pair (test_workflow.WorkflowTests.test_no_partial_pair) ... ok
+test_plan_workflow (test_workflow.WorkflowTests.test_plan_workflow) ... ok
+test_report_and_csv (test_workflow.WorkflowTests.test_report_and_csv) ... ok
+test_reschedule_and_cancel (test_workflow.WorkflowTests.test_reschedule_and_cancel) ... ok
+test_reschedule_conflict_keeps_old_slot (test_workflow.WorkflowTests.test_reschedule_conflict_keeps_old_slot) ... ok
+test_transaction_rollback (test_workflow.WorkflowTests.test_transaction_rollback) ... ok
+test_update_and_protected_delete (test_workflow.WorkflowTests.test_update_and_protected_delete) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.974s
+
+OK

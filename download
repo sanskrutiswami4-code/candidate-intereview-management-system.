@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.db
+*.db-*
+*.sqlite*
+*.log
+backups/
+pipeline.csv
+.DS_Store
+.idea/
+.vscode/

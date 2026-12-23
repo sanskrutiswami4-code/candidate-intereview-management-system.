@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shortlist · Hiring overview</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+  <script defer src="/forms.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <a class="brand" href="#overview"><img src="/logo.svg" alt="">Shortlist</a>
+      <nav aria-label="Main">
+        <a href="#overview">Overview</a>
+        <a href="#candidates">Candidates</a>
+        <a href="#jobs">Jobs</a>
+        <a href="#applications">Applications</a>
+        <a href="#interviews">Interviews</a>
+        <a href="#reports">Reports</a>
+      </nav>
+      <button class="guide" data-action="guide"><svg><use href="/icons.svg#book"/></svg>Guide</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-heading">
+      <div>
+        <h1 id="page-title">Hiring overview</h1>
+        <p id="subtitle"></p>
+      </div>
+      <div id="actions" class="actions"></div>
+    </div>
+    <div id="content" aria-live="polite">Loading records…</div>
+  </main>
+
+  <!-- One native dialog hosts a different form for each action. -->
+  <dialog id="editor" aria-labelledby="dialog-title">
+    <form id="record-form">
+      <div class="panel-heading">
+        <h2 id="dialog-title"></h2>
+        <button type="button" class="square" data-action="close" aria-label="Close">
+          <svg><use href="/icons.svg#close"/></svg>
+        </button>
+      </div>
+      <div id="fields"></div>
+      <p role="alert" id="error"></p>
+      <div class="form-actions">
+        <button type="button" id="delete" class="danger" title="Delete record" data-action="delete">
+          <svg><use href="/icons.svg#trash"/></svg>Delete
+        </button>
+        <button type="button" class="button" data-action="close">Cancel</button>
+        <button class="button primary" id="save">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="help" aria-labelledby="help-title">
+    <div class="panel-heading">
+      <h2 id="help-title">Getting started</h2>
+      <button class="square" data-action="close" aria-label="Close"><svg><use href="/icons.svg#close"/></svg></button>
+    </div>
+    <ol>
+      <li>Add a candidate and a job using unique IDs such as <b>C101</b> and <b>J101</b>.</li>
+      <li>Choose <b>New application</b> to connect them. Each pair can appear once.</li>
+      <li>Open an application to change its stage. Scheduling an interview moves Applied or Screening to Interview.</li>
+      <li>Give each interviewer a consistent ID such as <b>I101</b>. A time slot can only be used once per interviewer or application.</li>
+      <li>Open <b>Reports</b> for stage totals and a CSV download.</li>
+    </ol>
+    <p>All times use the local clock. Use fictional records only. Your browser and Python menu share the same SQLite file. Refresh after making changes in the menu.</p>
+    <button class="button primary" data-action="close">Got it</button>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>

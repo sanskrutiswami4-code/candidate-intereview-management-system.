@@ -1,0 +1,31 @@
+SHORTLIST
+Job Application and Interview Scheduler
+
+1. Extract the ZIP. Open the Shortlist folder.
+2. Install Python 3.10 or newer if needed.
+3. On Windows, double-click Start-Windows.bat.
+   You can also open a terminal in this folder and run
+
+   python app.py
+
+4. Keep the terminal open. If the page does not open automatically, visit
+   http://127.0.0.1:8000
+
+5. To stop the server, press Ctrl+C in the terminal.
+
+For the numbered Python menu, run
+
+   python app.py --cli
+
+On macOS and Linux, use python3 if needed.
+No extra packages are required.
+
+The sample records are fictional. The app saves changes automatically.
+For a fresh empty practice file, run
+
+   python app.py --empty --db data/practice.db
+
+Choose a new filename for each fresh start. Existing files are preserved.
+
+Open README.md for setup and docs/Demo.md for a five-minute walkthrough.
+Read docs/Design.md to follow how an application is saved in Python.
